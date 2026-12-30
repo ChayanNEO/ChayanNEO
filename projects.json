@@ -1,0 +1,26 @@
+{
+  "hide": ["Chayan_neo"],
+  "custom": {
+    "YatraIQ-AI-Trip-Planner": {
+      "title": "YatraIQ",
+      "text": "Plans a budget trip anywhere in India: transport, stays, food and an hour-by-hour itinerary. Its searchable directory covers 7,875 census towns and understands old names, so \"Bombay\" finds Mumbai.",
+      "tech": ["JavaScript", "HTML", "CSS", "no framework"]
+    },
+    "epicframe-event-management": {
+      "title": "EpicFrame",
+      "text": "Event management with separate workflows for organizers and attendees: QR tickets, agendas, sponsor approvals and per-event analytics. The API has a Jest and Supertest suite.",
+      "tech": ["React", "Express", "MongoDB", "JWT"]
+    },
+    "KisanBharosa": {
+      "text": "A marketplace where farmers list crops and buyers order them, with an admin side for users, products and orders. Servlets and JDBC all the way down to MySQL.",
+      "tech": ["Java", "JSP/Servlets", "MySQL", "Docker"],
+      "demo": "https://kisanbharosa.onrender.com",
+      "note": "first load can take a minute"
+    },
+    "Weather-Report": {
+      "title": "Weather Report",
+      "text": "Current, hourly and 7-day forecasts for any city. No build step and no API key.",
+      "tech": ["JavaScript", "Open-Meteo API"]
+    }
+  }
+}
